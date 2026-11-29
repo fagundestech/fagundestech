@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Banner @fagundestech" width="100%" />
-</div>
+![Banner @fagundestech](assets/banner.svg)
 
 <div align="center">
   <a href="https://git.io/typing-svg">
