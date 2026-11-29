@@ -1,0 +1,27 @@
+name: Generate Tetris Animation
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate Tetris SVG
+        uses: Platane/snk@v3 # Nota: se preferir o modo Tetris clássico, busque por "github-tetris" no GitHub Marketplace e substitua esta action mantendo o destino dist/github-tetris.svg
+        with:
+          github_user_name: fagundestech
+          outputs: |
+            dist/github-tetris.svg?palette=github-dark
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
