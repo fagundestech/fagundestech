@@ -1,6 +1,8 @@
 name: Generate Tetris Animation
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
@@ -16,8 +18,8 @@ jobs:
         uses: danish17/github-tetris@main
         with:
           github_user_name: fagundestech
-          outputs: |
-            dist/github-tetris.svg?palette=github-dark
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: dist/github-tetris.svg
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
