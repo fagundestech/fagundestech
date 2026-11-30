@@ -1,4 +1,4 @@
-![Banner @fagundestech](assets/banner.svg)
+
 
 <div align="center">
   <a href="https://git.io/typing-svg">
