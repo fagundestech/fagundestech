@@ -55,6 +55,16 @@ Olá! Sou estudante de **Ciência da Computação** apaixonado por desenvolvimen
 
 ---
 
+### 📫 Conecte-se comigo
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/williamfagundes94/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn William Fagundes" />
+  </a>
+</div>
+
+<br>
+
 <div align="center">
   <i>"A melhor maneira de aprender tecnologia é construindo com ela."</i>
 </div>
